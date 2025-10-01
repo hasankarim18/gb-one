@@ -1,0 +1,21 @@
+{
+  "name": "gb-one/heading",
+  "title": "Heading",
+  "icon": "star",
+  "description": "Shows warning, error or success notices...",
+  "keywords": ["heading", "message", "gb-one"],
+  "version": "1.0.0",
+  "attributes": {
+    "message": {
+      "type": "string",
+      "source": "html",
+      "selector": ".message"
+    }
+  },
+  "selectors": {
+    "root": ".wp-block-my-plugin-notice"
+  },
+  "supports": {
+    "align": true
+  }
+}
